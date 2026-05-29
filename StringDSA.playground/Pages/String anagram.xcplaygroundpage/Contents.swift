@@ -13,7 +13,7 @@ func isAnagram(_ str1: String, _ str2: String) -> Bool {
 }
 
 func isAnagram1() -> Bool {
-    
+    //concept - hash map
     var frequency = [Character: Int]()
     
     for char in string1 {

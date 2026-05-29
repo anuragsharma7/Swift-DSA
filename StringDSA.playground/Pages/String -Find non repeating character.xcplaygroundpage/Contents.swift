@@ -7,7 +7,7 @@ var greeting = "Hello, playground"
 //: [Next](@next)
 
 func firstUniqChar(_ s: String) -> Int {
-    
+    //concept - hash map
     var freq = [Character: Int]()
     
     for char in s {
